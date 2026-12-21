@@ -1,0 +1,116 @@
+{
+  "campus": {
+    "name": "Campus Kitchen",
+    "km": 9,
+    "items": [
+      {
+        "id": "paneer",
+        "name": "Paneer Tikka Bowl",
+        "inStock": 1,
+        "isVeg": true,
+        "price": 149
+      },
+      {
+        "id": "chicken",
+        "name": "Chicken Tikka Bowl",
+        "inStock": 1,
+        "isVeg": false,
+        "price": 169
+      },
+      {
+        "id": "mini",
+        "name": "Mini Veg Bowl",
+        "inStock": 1,
+        "isVeg": true,
+        "price": 119
+      },
+      {
+        "id": "butter",
+        "name": "Butter Chicken",
+        "inStock": 1,
+        "isVeg": false,
+        "price": 159
+      }
+    ]
+  },
+  "green": {
+    "name": "GreenChillyz",
+    "km": null,
+    "items": [
+      {
+        "id": "biryani",
+        "name": "Chicken Biryani",
+        "inStock": 1,
+        "isVeg": false,
+        "price": 330
+      }
+    ]
+  },
+  "pizza": {
+    "name": "Domino’s",
+    "km": 6.6,
+    "items": [
+      {
+        "id": "pizza",
+        "name": "Veggie Pizza",
+        "inStock": 1,
+        "isVeg": true,
+        "price": 159
+      },
+      {
+        "id": "garlic",
+        "name": "Garlic Bread",
+        "inStock": 1,
+        "isVeg": true,
+        "price": 99
+      },
+      {
+        "id": "pasta",
+        "name": "Baked Pasta",
+        "inStock": 1,
+        "isVeg": true,
+        "price": 139
+      }
+    ]
+  },
+  "spice": {
+    "name": "Spice Route",
+    "km": 7.7,
+    "items": [
+      {
+        "id": "butter",
+        "name": "Butter Chicken",
+        "inStock": 1,
+        "isVeg": false,
+        "price": 149
+      },
+      {
+        "id": "paneer",
+        "name": "Paneer Tikka Bowl",
+        "inStock": 1,
+        "isVeg": true,
+        "price": 139
+      }
+    ]
+  },
+  "handi": {
+    "name": "Handi House",
+    "km": 11.6,
+    "items": [
+      {
+        "id": "chicken",
+        "name": "Chicken Tikka Bowl",
+        "inStock": 1,
+        "isVeg": false,
+        "price": 159
+      },
+      {
+        "id": "butter",
+        "name": "Butter Chicken",
+        "inStock": 1,
+        "isVeg": false,
+        "price": 169
+      }
+    ]
+  }
+}

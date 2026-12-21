@@ -1,0 +1,16 @@
+# Render Blueprint for Campus+ (free plan).
+# One Python web service. Keep it at ONE instance: sessions live in memory.
+services:
+  - type: web
+    name: campusplus
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python -B server.py
+    healthCheckPath: /healthz
+    envVars:
+      # The public address of this service, for example https://campusplus.onrender.com
+      # Render asks you for this value when you create the Blueprint.
+      - key: APP_BASE_URL
+        sync: false
+      # PORT is set by Render itself. Do not add it here.

@@ -1,0 +1,2 @@
+# Campus+ uses only the Python standard library (Python 3.10 or newer).
+# There is nothing to install. This file exists so Render's build step has one.
